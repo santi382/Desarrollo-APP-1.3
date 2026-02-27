@@ -1,0 +1,10 @@
+<h1>Pokemons</h1>
+
+<ul>
+   <li *ngFor="let p of pokemons">
+      <img [src]="p.image" alt="{{p.name}}" width="80">
+      <span>{{ p.name | titlecase }}</span>
+   </li>
+</ul>
+
+<router-outlet></router-outlet>
